@@ -30,7 +30,7 @@ export default function App() {
   const [isSubmitting, setIsSubmitting] = useState(false);
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
 
-  const LINKEDIN_URL = "https://www.linkedin.com/in/stuart-robson-0a8754434";
+  const LINKEDIN_URL = "https://www.linkedin.com/in/stuart-robson-0a8734434";
   const WEB3FORMS_ACCESS_KEY = "06931be5-f53a-4fab-a401-ede21dd64cd6";
 
   useEffect(() => {
@@ -612,7 +612,7 @@ export default function App() {
                 03. Studio Leadership
               </span>
               <h2 className="text-3xl sm:text-4xl font-bold text-white tracking-tight mb-6">
-                Senior architectural execution. No junior handoffs.
+                Direct principal-led execution. No junior handoffs.
               </h2>
               <div className="space-y-3.5 text-xs font-mono text-slate-400">
                 <div className="flex items-center gap-3">
@@ -621,7 +621,7 @@ export default function App() {
                 </div>
                 <div className="flex items-center gap-3">
                   <span className="w-2 h-2 rounded-full bg-emerald-400" />
-                  <span className="text-slate-200">Open Degree in Information Technology</span>
+                  <span className="text-slate-200">BSc (Hons) Open in Information & Computing Technology</span>
                 </div>
                 <div className="flex items-center gap-3">
                   <span className="w-2 h-2 rounded-full bg-emerald-400" />
@@ -689,30 +689,31 @@ export default function App() {
 
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 max-w-4xl mx-auto">
             
-            {/* The Sprint Package */}
+            {/* The Q1 Founding Partner Pilot Package */}
             <div className="p-8 rounded-3xl bg-[#0c0e18] border-2 border-emerald-400/40 relative flex flex-col justify-between shadow-[0_0_40px_-15px_rgba(16,185,129,0.2)]">
               <div>
                 <div className="flex justify-between items-center mb-4">
                   <span className="text-[10px] font-mono px-2.5 py-0.5 rounded-full bg-emerald-500/20 text-emerald-300 border border-emerald-500/30 font-bold uppercase">
-                    Phased Sprint Build
+                    Q1 Founding Partner Pilot · 2 Slots
                   </span>
-                  <span className="text-xs font-mono text-slate-400">Fixed Cost</span>
+                  <span className="text-xs font-mono text-emerald-400 font-bold">£0 Upfront</span>
                 </div>
                 
-                <h3 className="text-2xl font-bold text-white mb-2">Custom Platform Build</h3>
-                <p className="text-sm text-slate-400 mb-6">Complete bespoke portal, custom database schema, API logic, and production deployment.</p>
+                <h3 className="text-2xl font-bold text-white mb-2">Founding Partner Sprint</h3>
+                <p className="text-sm text-slate-400 mb-6">Full-stack React/Next.js & Supabase build, or a custom-branded QuotePulse / QueueFlow deployment on your domain.</p>
 
                 <div className="mb-8 font-mono">
-                  <span className="text-4xl font-bold text-white">£2,500 – £3,500</span>
-                  <span className="text-xs text-slate-400 block mt-1">50% kickoff deposit / 50% on verified launch</span>
+                  <span className="text-4xl font-bold text-white">£1,350</span>
+                  <span className="text-sm text-slate-400 ml-2">Flat</span>
+                  <span className="text-xs text-slate-400 block mt-1">£0 upfront — 50% after live Vercel staging approval, 50% on handoff</span>
                 </div>
 
                 <ul className="space-y-3 text-xs font-mono text-slate-300 mb-8">
-                  <li className="flex items-center gap-2"><Check className="w-4 h-4 text-emerald-400" /> Full React + Tailwind Custom UI</li>
-                  <li className="flex items-center gap-2"><Check className="w-4 h-4 text-emerald-400" /> PostgreSQL Database & RLS Access Control</li>
-                  <li className="flex items-center gap-2"><Check className="w-4 h-4 text-emerald-400" /> Real-Time Updates & Dynamic Workflow Portals</li>
-                  <li className="flex items-center gap-2"><Check className="w-4 h-4 text-emerald-400" /> 100% Full Source Code & IP Handover</li>
-                  <li className="flex items-center gap-2"><Check className="w-4 h-4 text-emerald-400" /> 14 Days Post-Launch Warranty Support</li>
+                  <li className="flex items-center gap-2"><Check className="w-4 h-4 text-emerald-400 shrink-0" /> Full React / Next.js + Tailwind Custom UI</li>
+                  <li className="flex items-center gap-2"><Check className="w-4 h-4 text-emerald-400 shrink-0" /> PostgreSQL Database & Supabase RLS Security</li>
+                  <li className="flex items-center gap-2"><Check className="w-4 h-4 text-emerald-400 shrink-0" /> Custom QuotePulse, QueueFlow, or Bespoke Portal</li>
+                  <li className="flex items-center gap-2"><Check className="w-4 h-4 text-emerald-400 shrink-0" /> 100% Full Source Code & IP Handover</li>
+                  <li className="flex items-center gap-2"><Check className="w-4 h-4 text-emerald-400 shrink-0" /> Discounted in exchange for a named UK case study</li>
                 </ul>
               </div>
 
@@ -720,7 +721,7 @@ export default function App() {
                 href="#contact"
                 className="w-full inline-flex items-center justify-center py-3.5 text-xs font-mono font-bold text-slate-950 bg-emerald-400 hover:bg-emerald-300 rounded-xl transition-all active:scale-95 shadow-[0_0_20px_rgba(52,211,153,0.3)]"
               >
-                APPLY FOR NEXT SPRINT WINDOW
+                CLAIM Q1 FOUNDING PARTNER SLOT
               </a>
             </div>
 
