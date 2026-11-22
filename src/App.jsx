@@ -30,7 +30,7 @@ export default function App() {
   const [isSubmitting, setIsSubmitting] = useState(false);
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
 
-  const LINKEDIN_URL = "https://www.linkedin.com/in/stuart-robson-0a8734434";
+  const LINKEDIN_URL = "https://www.linkedin.com/in/stuart-robson-0a8754434";
   const WEB3FORMS_ACCESS_KEY = "06931be5-f53a-4fab-a401-ede21dd64cd6";
 
   useEffect(() => {
