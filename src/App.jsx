@@ -730,24 +730,24 @@ export default function App() {
               <div>
                 <div className="flex justify-between items-center mb-4">
                   <span className="text-[10px] font-mono px-2.5 py-0.5 rounded-full bg-white/[0.08] text-slate-300 uppercase">
-                    Monthly SLA
+                    MANAGED CARE
                   </span>
                   <span className="text-xs font-mono text-slate-400">Continuous Support</span>
                 </div>
                 
                 <h3 className="text-2xl font-bold text-white mb-2">Platform Care & Retention</h3>
-                <p className="text-sm text-slate-400 mb-6">Proactive infrastructure monitoring, automated backups, and dedicated feature iteration.</p>
+                <p className="text-sm text-slate-400 mb-6">Managed cloud hosting, automated backups, security updates, and next-business-day support.</p>
 
                 <div className="mb-8 font-mono">
-                  <span className="text-4xl font-bold text-white">£400 – £600</span>
+                  <span className="text-4xl font-bold text-white">£150</span>
                   <span className="text-xs text-slate-400 block mt-1">per month / Cancel anytime</span>
                 </div>
 
                 <ul className="space-y-3 text-xs font-mono text-slate-300 mb-8">
-                  <li className="flex items-center gap-2"><Check className="w-4 h-4 text-slate-400" /> Continuous Database Scaling & Health Audits</li>
-                  <li className="flex items-center gap-2"><Check className="w-4 h-4 text-slate-400" /> Up to 10 Hours of Monthly Feature Additions</li>
-                  <li className="flex items-center gap-2"><Check className="w-4 h-4 text-slate-400" /> 4-Hour Response Service Level Agreement</li>
-                  <li className="flex items-center gap-2"><Check className="w-4 h-4 text-slate-400" /> Security Dependency Patches & Backups</li>
+                  <li className="flex items-center gap-2"><Check className="w-4 h-4 text-slate-400" /> Managed Cloud Hosting & Uptime Monitoring</li>
+                  <li className="flex items-center gap-2"><Check className="w-4 h-4 text-slate-400" /> Automated Daily Database Backups</li>
+                  <li className="flex items-center gap-2"><Check className="w-4 h-4 text-slate-400" /> Security & Dependency Patches</li>
+                  <li className="flex items-center gap-2"><Check className="w-4 h-4 text-slate-400" /> Next-Business-Day Email Support (New Features Scoped Separately)</li>
                 </ul>
               </div>
 
